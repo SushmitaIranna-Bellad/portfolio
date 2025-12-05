@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Sushmita Iranna Bellad — Personal Website</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- header -->
+  <header class="site-header">
+    <div class="brand">
+      <div class="logo">SI</div>
+      <div>Sushmita Iranna Bellad</div>
+    </div>
+    <div class="header-actions">
+      <a class="sign-in" href="#">Portfolio</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+
+      <!-- Top pill -->
+      <div class="pill center">
+        <span style="height:10px;width:10px;border-radius:50%;background:#7ee7c6;display:inline-block"></span>
+        Welcome to My Personal Website
+      </div>
+
+      <!-- Main heading -->
+      <h1>
+        My <span class="accent">Portfolio</span><br>
+        Resume & Bio-Data
+      </h1>
+
+      <!-- Subtitle -->
+      <p class="lead">
+        Explore my resume, biodata, skills, academic background and projects —
+        all neatly organized in a clean personal website.
+      </p>
+
+      <!-- MAIN BUTTON -->
+      <div class="center" style="margin-top:20px">
+        <a id="enterProfileBtn" class="google-btn" href="dashboard.html">
+          Enter My Website
+        </a>
+      </div>
+
+      <!-- Small note -->
+      <div class="small-note center" style="margin-top:10px">
+        Scroll down to explore different sections
+      </div>
+
+      <!-- Feature cards -->
+      <div class="features" style="margin-top:36px">
+
+        <div class="feature">
+          <div class="feature-icon">📄</div>
+          <h4>My Resume</h4>
+          <p>View my full resume — skills, education, projects and certifications.</p>
+        </div>
+
+        <div class="feature">
+          <div class="feature-icon">🗂️</div>
+          <h4>My Bio-Data</h4>
+          <p>Detailed biodata with complete personal and academic information.</p>
+        </div>
+
+        <div class="feature">
+          <div class="feature-icon">🔗</div>
+          <h4>Portfolio Sections</h4>
+          <p>Easily navigate to resume and biodata through a clean dashboard.</p>
+        </div>
+
+        <div class="feature">
+          <div class="feature-icon">✨</div>
+          <h4>Professional Look</h4>
+          <p>Designed as a real personal portfolio for interviews & presentations.</p>
+        </div>
+
+      </div>
+
+      <!-- Bottom tagline -->
+      <div style="margin-top:22px;text-align:center;color:#1f6b54;font-weight:600;">
+        My Personal Portfolio & Professional Profile
+      </div>
+
+    </section>
+  </main>
+
+  <!-- Toast (unused but kept for design consistency) -->
+  <div id="globalToast" class="toast">Saved</div>
+
+  <!-- Script (only for navigation effects) -->
+  <script>
+    // This script ONLY handles navigation if needed.
+    document.getElementById("enterProfileBtn").addEventListener("click", function(){
+      window.location.href = "dashboard.html";
+    });
+  </script>
+
+</body>
+</html>
